@@ -1,5 +1,5 @@
 import { PUZZLE } from "./puzzle.js"
-import confetti from 'https://cdn.skypack.dev/canvas-confetti'
+import confetti from 'https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/+esm'
 
 
 const GRID = PUZZLE['grid']
